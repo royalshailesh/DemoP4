@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Priyanshi ✨</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Page 1: Kuchupuchu Apology -->
+        <div class="page active" id="page1">
+            <div class="page-content fade-in">
+                <h2 class="subtitle">FOR MY</h2>
+                <h1 class="title pink-gradient">KUCHUPUCHU ✧</h1>
+                <div class="text-content">
+                    <p class="cursive-text pink-text">I am</p>
+                    <div class="word-bubble">
+                        <span class="small-text">really</span>
+                    </div>
+                    <h1 class="big-sorry">SORRY</h1>
+                </div>
+                <p class="message">I made this specially just for you, for moments when<br>
+                you're mad. Take a deep breath, read slowly, and<br>
+                check <span class="pink-text">what I made for you 💗</span>.</p>
+                
+                <div class="hello-kitty-heart">
+                    <img src="IMG_0661.GIF" alt="Hello Kitty" class="floating-image">
+                </div>
+                
+                <button class="next-btn" onclick="nextPage()">Next →</button>
+            </div>
+        </div>
+
+        <!-- Page 2: Fill the Heart Game -->
+        <div class="page" id="page2">
+            <div class="page-content fade-in">
+                <h2 class="game-title">Fill the heart to continue</h2>
+                
+                <div class="heart-grid">
+                    <div class="grid-cell filled" data-index="0">❤️</div>
+                    <div class="grid-cell" data-index="1">❌</div>
+                    <div class="grid-cell" data-index="2">❌</div>
+                    <div class="grid-cell" data-index="3">❌</div>
+                    <div class="grid-cell center-cell filled" data-index="4">❤️</div>
+                    <div class="grid-cell" data-index="5">❌</div>
+                    <div class="grid-cell" data-index="6">❌</div>
+                    <div class="grid-cell" data-index="7">❌</div>
+                    <div class="grid-cell filled" data-index="8">❤️</div>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                    <button class="next-btn disabled" id="game-next" onclick="nextPage()">Next →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3: Letter -->
+        <div class="page" id="page3">
+            <div class="page-content fade-in">
+                <div class="letter-card">
+                    <h2 class="letter-header">A LETTER</h2>
+                    <h3 class="pink-cursive">FOR YOU ✧</h3>
+                    <p class="letter-salutation pink-cursive">Priyanshiii,</p>
+                    
+                    <div class="cute-cat-corner">
+                        <img src="Image (3).jpeg" alt="Cute cat with flower" class="corner-cat">
+                    </div>
+                    
+                    <p class="letter-text">I'm sorry for the moments I hurt you. You mean<br>
+                    everything to me — and I just want your smile<br>
+                    back. 💗</p>
+                    
+                    <div class="love-stamp">
+                        <div class="stamp-circle">
+                            <span class="stamp-text">LOVE</span>
+                            <span class="stamp-heart">❤️</span>
+                            <span class="stamp-text-bottom">STAMPED</span>
+                        </div>
+                    </div>
+                    
+                    <p class="letter-signature">With all my love — Your Shaileshh 💗</p>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                    <button class="next-btn" onclick="nextPage()">Next →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 4: Special Cards -->
+        <div class="page" id="page4">
+            <div class="page-content fade-in">
+                <div class="card-container">
+                    <h1 class="card-title">Special Cards</h1>
+                    <hr class="divider">
+                    
+                    <div class="card-header">
+                        <span class="card-from">FROM: Me</span>
+                        <span class="card-to">TO: Priyanshi</span>
+                    </div>
+                    
+                    <div class="special-card">
+                        <button class="carousel-btn left" onclick="prevCard()">‹</button>
+                        <div class="card-image">
+                            <img id="currentCard" src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" alt="For You">
+                            <p class="card-message">💐 Flowers For You</p>
+                        </div>
+                        <button class="carousel-btn right" onclick="nextCard()">›</button>
+                        <span class="heart-icon">💗</span>
+                    </div>
+                    
+                    <div class="card-footer">
+                        <p><strong>DATE:</strong> Now</p>
+                        <p><strong>VALID FOR:</strong> Forever</p>
+                        <p class="card-signature pink-cursive">with love, Your Shaileshh 💗</p>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                    <button class="next-btn" onclick="nextPage()">Next →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 5: Songs Dedicated -->
+        <div class="page" id="page5">
+            <div class="page-content fade-in">
+                <h1 class="songs-title">Songs Dedicated To You 💗</h1>
+                
+                <div class="music-player">
+                    <div class="album-art">
+                        <video class="album-video" autoplay loop muted playsinline>
+                            <source src="729D9D81-5AAF-4205-A25C-38A4D5D6C289.MP4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    
+                    <div class="song-info">
+                        <p class="status" id="musicStatus">PAUSED</p>
+                        <h2 class="song-name">Humdum-Humdum</h2>
+                    </div>
+                    
+                    <audio id="audioPlayer" src="Humdum-Downringtone.com.mp3"></audio>
+                    
+                    <div class="progress-container">
+                        <span class="time" id="currentTime">0:00</span>
+                        <div class="progress-bar" id="progressBar">
+                            <div class="progress-fill" id="progress"></div>
+                            <div class="progress-dot"></div>
+                        </div>
+                        <span class="time" id="duration">0:00</span>
+                    </div>
+                    
+                    <div class="controls">
+                        <button class="control-btn" onclick="previousSong()">⏮</button>
+                        <button class="control-btn play-btn" id="playBtn" onclick="togglePlay()">▶️</button>
+                        <button class="control-btn" onclick="nextSong()">⏭</button>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                    <button class="next-btn" onclick="nextPage()">Next →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 6: Thank You -->
+        <div class="page" id="page6">
+            <div class="page-content fade-in">
+                <div class="thank-you-card">
+                    <p class="small-header">FOR MY LOVE ✧</p>
+                    
+                    <h1 class="thank-you-title pink-gradient">Thank You</h1>
+                    <h2 class="thank-you-subtitle">FOR BEING MINE 💗</h2>
+                    
+                    <p class="thank-you-text">I hope this little space made you smile.<br>
+                    You are my favorite part of every day — always 💗</p>
+                    
+                    <div class="thank-you-cat">
+                        <img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" alt="Thank You Cat">
+                        <span class="thank-you-label">Thank You</span>
+                    </div>
+                    
+                    <p class="made-with">made with 💗 and sparkles — forever yours</p>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                    <button class="next-btn" onclick="nextPage()">Next →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 7: Reasons I Love You -->
+        <div class="page" id="page7">
+            <div class="page-content fade-in">
+                <h1 class="reasons-title">Reasons Why I Love You</h1>
+                <div class="hearts-container" id="heartsContainer"></div>
+                
+                <div class="reasons-grid">
+                    <div class="reason-card bounce-in" style="animation-delay: 0.1s">
+                        <span class="reason-emoji">😊</span>
+                        <p>Your smile makes my day</p>
+                    </div>
+                    <div class="reason-card bounce-in" style="animation-delay: 0.2s">
+                        <span class="reason-emoji">💕</span>
+                        <p>You understand me like no one else</p>
+                    </div>
+                    <div class="reason-card bounce-in" style="animation-delay: 0.3s">
+                        <span class="reason-emoji">🌟</span>
+                        <p>You make everything better</p>
+                    </div>
+                    <div class="reason-card bounce-in" style="animation-delay: 0.4s">
+                        <span class="reason-emoji">🎵</span>
+                        <p>Your laugh is my favorite sound</p>
+                    </div>
+                    <div class="reason-card bounce-in" style="animation-delay: 0.5s">
+                        <span class="reason-emoji">🌈</span>
+                        <p>You bring color to my life</p>
+                    </div>
+                    <div class="reason-card bounce-in" style="animation-delay: 0.6s">
+                        <span class="reason-emoji">✨</span>
+                        <p>You're simply magical</p>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                    <button class="next-btn" onclick="nextPage()">Next →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 8: You Are My Everything -->
+        <div class="page" id="page8">
+            <div class="page-content fade-in">
+                <div class="everything-container">
+                    <h1 class="everything-title">You Are My</h1>
+                    <div class="word-carousel">
+                        <span class="carousel-word active">EVERYTHING ✨</span>
+                        <span class="carousel-word">SUNSHINE ☀️</span>
+                        <span class="carousel-word">HAPPINESS 😊</span>
+                        <span class="carousel-word">WORLD 🌍</span>
+                        <span class="carousel-word">DREAM 💭</span>
+                        <span class="carousel-word">FOREVER 💕</span>
+                    </div>
+                    
+                    <div class="love-letter">
+                        <p>Dear Priyanshi,</p>
+                        <p>Every moment with you is a treasure. You've brought so much joy, love, and meaning into my life. When I'm with you, everything feels right.</p>
+                        <p>You're not just my girlfriend - you're my best friend, my confidant, my everything. I can't imagine my life without you.</p>
+                        <p>Thank you for being you. Thank you for loving me. Thank you for making every day an adventure.</p>
+                        <p class="signature">Forever Yours,<br>Your Shaileshh 💗</p>
+                    </div>
+                    
+                    <div class="floating-hearts-animation"></div>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                    <button class="next-btn" onclick="nextPage()">Next →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 9: Photo Gallery -->
+        <div class="page" id="page9">
+            <div class="page-content fade-in">
+                <h1 class="gallery-title">Our Moments Together 📸</h1>
+                
+                <div class="polaroid-gallery">
+                    <div class="polaroid" style="transform: rotate(-5deg);">
+                        <img src="Image (10).jpeg" alt="Memory 1">
+                        <p>Every moment with you</p>
+                    </div>
+                    <div class="polaroid" style="transform: rotate(3deg);">
+                        <img src="Image (11).jpeg" alt="Memory 2">
+                        <p>Is a memory I treasure</p>
+                    </div>
+                    <div class="polaroid" style="transform: rotate(-3deg);">
+                        <img src="Image (13).jpeg" alt="Memory 3">
+                        <p>Forever and always</p>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                    <button class="next-btn" onclick="nextPage()">Next →</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 10: Forever Yours -->
+        <div class="page" id="page10">
+            <div class="page-content fade-in">
+                <div class="final-page">
+                    <div class="sparkles">✨ ✨ ✨</div>
+                    <h1 class="final-title">I Love You</h1>
+                    <h2 class="final-name">Priyanshi</h2>
+                    <div class="heart-burst">
+                        💗 💕 💖 💗 💕 💖
+                    </div>
+                    
+                    <div class="final-message">
+                        <p>You are the most beautiful chapter of my life… and this is just the beginning.</p>
+                        <br>
+                        <p>Everything that has happened till now…</p>
+                        <p>it's still in my mind, and I've taken every moment as a lesson.</p>
+                        <p>I'm already working on myself, fixing what hurt us,</p>
+                        <p>because we deserve a love that grows, heals, and becomes unbreakable.</p>
+                        <br>
+                        <p>Every day with you feels like a blessing.</p>
+                        <p>Every smile of yours feels like home.</p>
+                        <p>Every moment with you feels like forever wrapped in a heartbeat.</p>
+                        <br>
+                        <p>I promise to hold your hand through every high and every low.</p>
+                        <p>To choose you in every lifetime.</p>
+                        <p>To love you in ways even words can't express.</p>
+                        <p>To protect your peace, your heart, and your smile—always.</p>
+                    </div>
+                    
+                    <div class="infinity-symbol">
+                        <p>∞</p>
+                        <span>Forever Yours</span>
+                    </div>
+                    
+                    <button class="restart-btn" onclick="restartJourney()">♥️ Start Again ♥️</button>
+                </div>
+                
+                <div class="button-group">
+                    <button class="back-btn" onclick="prevPage()">← Back</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti container -->
+    <div id="confetti-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
